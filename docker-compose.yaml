@@ -1,0 +1,7 @@
+services:
+  adam:
+    build:
+      context: .
+    volumes:
+      - .:/lab2/
+    environment:

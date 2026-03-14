@@ -9,6 +9,9 @@
     "chai": "^4.3.4",
     "ethereum-waffle": "^3.4.0",
     "ethers": "^5.4.5",
-    "hardhat": "^2.6.1"
+    "hardhat": "2.22.14"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
   }
 }
