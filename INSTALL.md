@@ -87,3 +87,14 @@ run `npm test`, just that
 ### Notice
 If you have anything to ask, you can directly contact me
 
+and if you want to install and use latest version of node run this
+```bash
+nvm install --lts
+```
+
+and 
+
+```bash
+nvm use --lts
+```
+
